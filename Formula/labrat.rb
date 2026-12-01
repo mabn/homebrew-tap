@@ -1,25 +1,25 @@
 class Labrat < Formula
   desc "A fast, lightweight GitLab simulator for testing anything that talks to GitLab"
   homepage "https://github.com/mabn/labrat"
-  version "0.3.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mabn/labrat/releases/download/v0.3.0/labrat-aarch64-apple-darwin.tar.xz"
-      sha256 "e7a15149b23850a7a7de032a3e9f6aa0878f22a8dad616d35b716d75949e2c0a"
+      url "https://github.com/mabn/labrat/releases/download/v0.5.0/labrat-aarch64-apple-darwin.tar.xz"
+      sha256 "fb1bd42f55c3f113bb8de8bc5704a73a32b286dc273448d68970eb452177f5ff"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mabn/labrat/releases/download/v0.3.0/labrat-x86_64-apple-darwin.tar.xz"
-      sha256 "853168e3b02a73a3c9ed1f46af099f6cc966885d3368b20ba9ae625229530e08"
+      url "https://github.com/mabn/labrat/releases/download/v0.5.0/labrat-x86_64-apple-darwin.tar.xz"
+      sha256 "6dc0441d88ba971bd1036dee69228fe3443014cd21f8d388e0bb746fbbe15c6c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mabn/labrat/releases/download/v0.3.0/labrat-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "ec2a49e42baae256730f8fc05eabfae9846f33af61d09b4255c4bd4362f125b2"
+      url "https://github.com/mabn/labrat/releases/download/v0.5.0/labrat-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "e782c2d5c19618c5a98c2b886ee0f44ffa91af209abea865c87c6a2aeabe64f5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mabn/labrat/releases/download/v0.3.0/labrat-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "2bb91c1ced89aed6d6896c1083e09769e94b8a9afcefed45e58c9bb730b50f5e"
+      url "https://github.com/mabn/labrat/releases/download/v0.5.0/labrat-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "a6fc774b888949ef2772aca89735504ceb67dffb7ae0bf527f5b54653d7bd2fc"
     end
   end
 
